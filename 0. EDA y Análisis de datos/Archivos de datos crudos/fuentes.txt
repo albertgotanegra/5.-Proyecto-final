@@ -1,0 +1,6 @@
+https://www.kaggle.com/datasets/hanzalamushtaq/50k-global-retail-sales-and-customer-ratings-data      
+https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?end=2025&start=1960&view=chart       (pib per capita)
+https://data.worldbank.org/indicator/SP.POP.TOTL          (Población total)
+https://data.worldbank.org/indicator/IT.NET.USER.ZS     (usuarios de internet)
+https://data.worldbank.org/indicator/NE.CON.PRVT.CD (CONSUMO HOGAR)
+https://data.worldbank.org/indicator/IT.NET.USER.ZS  (USO INTERNET)
