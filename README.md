@@ -18,3 +18,4 @@ FASE LIMPIEZA Y TRANSFORMACIÓN
         8. Merging: se combinaron primero los 4 indicadores del Banco Mundial en una única tabla macroeconómica por país y posteriormente se cruzaron (left join) mediante "Country Code" con el historial transaccional, generando el dataset maestro definitivo de 22 columnas.
         
 FASE DE ANÁLISIS
+    El presente estudio tiene como objetivo analizar el comportamiento transaccional de una plataforma de comercio electrónico durante el año 2023 a través de 6 mercados internacionales y evaluar si existe relación entre el rendimiento comercial y los indicadores socioeconómicos de cada país obtenidos del Banco Mundial.
